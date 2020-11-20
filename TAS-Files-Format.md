@@ -20,3 +20,6 @@ The levels are referred to in the game code with the format `1_1`, `1_2`, ..., `
 2,1
 ```
 Where the first number is the _level type_ (see above) and the second number is the level number.
+
+# Controls
+TAS controls use the `.txt` file extension and are split into files, one file for each level, which are also sorted into folders for each level type (see "Level Naming System" above) under `/tas`
