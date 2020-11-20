@@ -1,0 +1,10 @@
+If you want to be able to run `mod.py`, the script which parses the files under `/tas` and and injects the corresponding bytecode into the swf file, there are some things you will need to set up.
+
+# Python
+> Note: Python version 3 is required for this project
+
+You will need to install a Python interpreter to run `mod.py` since it's a Python script.
+
+It is recommended that you add Python to your _PATH_ so that you can launch Python in your terminal from anywhere.
+
+# RABCDasm
