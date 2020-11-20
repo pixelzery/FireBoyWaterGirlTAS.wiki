@@ -30,9 +30,9 @@ The inputs are written in the following format:
 
 ```
 fireboy:
-u 5, r 10
-l 8
-s 5
+u 5, r 10   # this is a comment
+l 8         # everything after the '#' character is ignored
+s 5         # which may be helpful for annotation purposes
 r 10
 
 watergirl:
@@ -52,3 +52,9 @@ watergirl:
 Hold RIGHT for 10 frames
 After the 10 frames, hold LEFT for next 2 frames
 ```
+The commands on any single line (separated by commas) will be executed simulatenously, however, you can make some of those commands last less than others -- such as holding down RIGHT for 10 frames and also hold down UP at the same time too, but only for the first 5 frames (the first line of the example above)
+
+Commands on every new line will be executed sequentially, directly after the longest running command of the previous line.
+
+The files must be split into a section for each character, marked with `fireboy:` and `watergirl`.
+The first command of each section corresponds to what the TAS should do on the first frame (as soon as the level starts) for each character.
