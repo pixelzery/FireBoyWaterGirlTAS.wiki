@@ -22,4 +22,33 @@ The levels are referred to in the game code with the format `1_1`, `1_2`, ..., `
 Where the first number is the _level type_ (see above) and the second number is the level number.
 
 # Controls
-TAS controls use the `.txt` file extension and are split into files, one file for each level, which are also sorted into folders for each level type (see "Level Naming System" above) under `/tas`
+TAS controls use the `.txt` file extension and are split into files, one file for each level, which are also sorted into folders for each level type (see "Level Naming System" above) under `/tas`.
+
+Each level has a corresponding set of inputs located at `/tas/<level type>/XX.txt` (where XX is a 2 digit number).
+
+The inputs are written in the following format:
+
+```
+fireboy:
+u 5, r 10
+l 8
+s 5
+r 10
+
+watergirl:
+r 10
+l 2
+```
+
+For example, the above code will do the following:
+```
+fireboy:
+Hold RIGHT for 10 frames, and hold UP at the same time as this for the first 5 frames.
+After the 10 frames, hold LEFT for 8 frames
+After the 8 frames, sleep for 5 frames
+After the 5 frames, hold RIGHT for 10 frames
+
+watergirl:
+Hold RIGHT for 10 frames
+After the 10 frames, hold LEFT for next 2 frames
+```
