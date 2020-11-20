@@ -19,4 +19,4 @@ You should not need to manually install/set this up this any more since in newer
 # Flash Projector
 `mod.py` can optionally automatically launch the modified swf file once it has finished creating it using Adobe flash projector.
 
-You should not need to manually install/set this up this any more since in newer versions of the repo, RABCDAsm is bundled with the code already.
+You should not need to manually install/set this up this any more since in newer versions of the repo, this is bundled with the code already.
