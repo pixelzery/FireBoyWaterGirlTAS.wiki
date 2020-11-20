@@ -58,3 +58,16 @@ Commands on every new line will be executed sequentially, directly after the lon
 
 The files must be split into a section for each character, marked with `fireboy:` and `watergirl`.
 The first command of each section corresponds to what the TAS should do on the first frame (as soon as the level starts) for each character.
+
+## Commands
+Commands are of the format:
+```
+X 200
+```
+Where the second part is the duration and `X` is:
+| `x` | Description |
+|---|-------------|
+| u | _Up_ button          |
+| r | _Right_ button       |
+| l | _Left_ button        |
+| s | Sleep       |
