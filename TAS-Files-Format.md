@@ -26,6 +26,8 @@ TAS controls use the `.txt` file extension and are split into files, one file fo
 
 Each level has a corresponding set of inputs located at `/tas/<level type>/XX.txt` (where XX is a 2 digit number).
 
+> Note: please use zero-padded file names such as _02.txt_ instead of _2.txt_
+
 The inputs are written in the following format:
 
 ```
