@@ -11,12 +11,12 @@ Python can be installed from here: https://www.python.org/downloads/
 
 The script itself has no pip dependencies.
 
-# RABCDasm
-RABCDasm (https://github.com/CyberShadow/RABCDAsm) is a tool that `mod.py` internally uses to disassemble and reassemble the swf file.
+# RABCDAsm
+RABCDAsm (https://github.com/CyberShadow/RABCDAsm) is a tool that `mod.py` internally uses to disassemble and reassemble the swf file.
 
-To use `mod.py`, you will need RABCDasm installed and in your _PATH_
+You should not need to manually install/set this up this any more since in newer versions of the repo, RABCDAsm is bundled with the code already.
 
 # Flash Projector
 `mod.py` can optionally automatically launch the modified swf file once it has finished creating it using Adobe flash projector.
 
-Flash projector must be installed and in your _PATH_ for this to work.
+You should not need to manually install/set this up this any more since in newer versions of the repo, RABCDAsm is bundled with the code already.
