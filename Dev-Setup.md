@@ -5,6 +5,14 @@ If you want to be able to run `mod.py`, the script which parses the files under 
 
 You will need to install a Python interpreter to run `mod.py` since it's a Python script.
 
-It is recommended that you add Python to your _PATH_ so that you can launch Python in your terminal from anywhere.
+It is recommended that you add Python to your _PATH_ so that you can launch Python in your terminal from anywhere (there will be an option for this in the Windows installer).
+
+Python can be installed from here https://www.python.org/downloads/
 
 # RABCDasm
+RABCDasm (https://github.com/CyberShadow/RABCDAsm) is a tool that `mod.py` internally uses to disassemble and reassemble the swf file.
+
+To use `mod.py`, you will need RABCDasm installed and in your _PATH_
+
+# Flash Projector
+`mod.py` can 
