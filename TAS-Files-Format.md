@@ -1,7 +1,7 @@
 All TAS programming related files belong under the `/tas` directory.
 This includes the order that the TAS should visit each level, and the sequence of controls for each level.
 
-# Level Representation
+# Level Naming System
 Internally, the game splits up the levels into three "types", `adventure`, `puzzle` and `speed`.
 
 The levels are referred to in the game code with the format `1_1`, `1_2`, ..., `2_1`, `2_2`, ... and so on, where the first number represents the level type and the second number is a level number, where:
