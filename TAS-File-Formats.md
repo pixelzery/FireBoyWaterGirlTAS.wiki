@@ -58,7 +58,7 @@ The commands on any single line (separated by commas) will be executed simulaten
 
 Commands on every new line will be executed sequentially, directly after the longest running command of the previous line.
 
-The files must be split into a section for each character, marked with `fireboy:` and `watergirl`.
+The files must be split into a section for each character, marked with `fireboy:` and `watergirl:`.
 The first command of each section corresponds to what the TAS should do on the first frame (as soon as the level starts) for each character.
 
 ## Commands
