@@ -9,8 +9,6 @@ It is recommended that you add Python to your _PATH_ so that you can launch Pyth
 
 Python can be installed from here: https://www.python.org/downloads/
 
-The script itself has no pip dependencies.
-
 # RABCDAsm
 RABCDAsm (https://github.com/CyberShadow/RABCDAsm) is a tool that `mod.py` internally uses to disassemble and reassemble the swf file.
 
